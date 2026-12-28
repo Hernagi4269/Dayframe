@@ -1,7 +1,7 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#f5f5f7"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.json"><title>Dayframe</title><style>
 :root{color-scheme:light dark;--bg:#f5f5f7;--card:#fff;--ink:#222;--muted:#777;--accent:#367b69;--line:#ddd}@media(prefers-color-scheme:dark){:root{--bg:#161618;--card:#242426;--ink:#eee;--muted:#aaa;--line:#444;--accent:#80c4ad}}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px -apple-system,BlinkMacSystemFont,sans-serif}main{max-width:650px;margin:auto;padding:16px 16px 110px}header, .row{display:flex;align-items:center;gap:10px;justify-content:space-between}header{padding:8px 0}button,input,textarea,select{font:inherit;color:inherit}button{border:0;background:var(--card);border-radius:10px;padding:10px;cursor:pointer}button.primary{background:var(--accent);color:var(--bg)}input,textarea,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card)}input[type=checkbox]{width:22px;height:22px;accent-color:var(--accent)}section,.panel{background:var(--card);border-radius:14px;padding:14px;margin:12px 0}h2{font-size:17px;margin:0 0 10px}small,.muted{color:var(--muted);font-size:13px}p{margin:8px 0;white-space:pre-wrap;overflow-wrap:anywhere}.item{border-bottom:1px solid var(--line);padding:10px 0}.item:last-child{border:0}.grow{flex:1;min-width:0}.done{text-decoration:line-through;color:var(--muted)}nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;background:var(--card);padding:8px 0 calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}nav button{font-size:13px;flex:1;max-width:160px}dialog{border:0;border-radius:16px;background:var(--bg);color:var(--ink);width:min(94%,500px);max-height:85dvh;overflow:auto;padding:18px}dialog::backdrop{background:#0007}label{display:block;margin:12px 0 5px;font-size:14px}.warn{color:#c66b39}.google{border-left:3px solid #4285f4;padding-left:9px}.current{border-left:3px solid var(--accent);padding-left:9px}.time{font-variant-numeric:tabular-nums;min-width:48px;font-size:14px}.gap{border:1px dashed var(--line);width:100%;color:var(--muted)}.wide{width:100%}
  
-/* v0.3.70 compact mobile hierarchy */
+/* v0.3.71 compact mobile hierarchy */
 :root{--bg:#eef1f5;--card:#fff;--ink:#182332;--muted:#64748b;--accent:#176b59;--line:#dce3eb;--soft:#e6f3ee;--blue:#2869c7}
 @media(prefers-color-scheme:dark){:root{--bg:#111720;--card:#1b2532;--ink:#f0f4fa;--muted:#a4b3c6;--accent:#77d6b6;--line:#344354;--soft:#233c39;--blue:#83b5ff}}
 body{font-size:15px;line-height:1.4}main{padding:12px 14px 96px;max-width:600px}header{gap:5px;padding:4px 0 10px}header strong{font-size:15px;letter-spacing:-.4px;flex:1;text-align:center;white-space:nowrap}header button{min-width:34px;height:36px;padding:5px;font-size:18px;border:1px solid var(--line)}section{padding:12px;margin:10px 0;border:1px solid var(--line);border-radius:12px}h2{font-size:15px;letter-spacing:.02em;margin:0}section>.row:first-child{margin-bottom:8px}section>.row:first-child button{background:var(--soft);color:var(--accent);min-width:34px;padding:5px 9px;font-weight:700}button{padding:8px 10px;border-radius:8px}small,.muted{font-size:12px}p{margin:5px 0}.item{padding:9px 0;gap:8px}.item button{color:var(--muted);padding:5px 9px}.time{font-size:14px;font-weight:650;min-width:54px;line-height:1.35}.time small{font-weight:400}.google{border-left:3px solid var(--blue);padding-left:9px}.current{border-left:3px solid var(--accent);padding-left:9px;background:var(--soft)}.gap{font-size:12px;padding:5px;margin:3px 0;background:transparent;border-radius:6px}.wide{margin:4px 0;border:1px solid var(--line);font-size:14px}.wide:last-of-type{background:var(--soft);color:var(--accent);font-weight:650}nav{padding:5px 4px calc(5px + env(safe-area-inset-bottom));gap:3px}nav button{font-size:11px;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 2px;color:var(--muted)}nav button.active{color:var(--accent);background:var(--soft);font-weight:700}nav svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.status{background:var(--soft);border-color:var(--accent)}.status .clock{font-size:24px;font-weight:700;letter-spacing:-.6px;font-variant-numeric:tabular-nums;color:var(--accent)}.status .nowname{font-size:18px;font-weight:700;margin:5px 0}.status .nextline{border-top:1px solid var(--line);margin-top:9px;padding-top:8px;display:flex;align-items:center;gap:10px}.status .nextline strong{font-size:14px}.progress{height:4px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:8px}.progress span{display:block;height:100%;background:var(--accent)}.empty{color:var(--muted);font-size:12px;padding:3px 0 6px}.sync-line{display:flex;align-items:center;gap:6px;margin:3px 0 8px}.sync-line button{padding:3px 8px;color:var(--blue);background:transparent}.schedule .item{position:relative;margin-left:4px;padding-left:12px;border-left:2px solid var(--line)}.schedule .item.google{border-left-color:var(--blue)}.schedule .item.current{border-left-color:var(--accent)}.schedule .item:before{content:'';position:absolute;left:-5px;top:15px;width:8px;height:8px;border-radius:50%;background:var(--muted);border:1px solid var(--card)}.schedule .item.google:before{background:var(--blue)}.schedule .item.current:before{background:var(--accent)}dialog{border:1px solid var(--line)}input[type=checkbox]{flex-shrink:0} 
@@ -16,7 +16,7 @@ body{font-size:15px;line-height:1.4}main{padding:12px 14px 96px;max-width:600px}
 dialog:has(.diary-reader){min-height:0;max-height:85dvh;padding:0;width:min(94%,500px)}.diary-reader{padding:18px 22px 26px}.diary-reader .diary-toolbar{margin:0 0 20px;padding-bottom:12px;border-bottom:1px solid var(--line)}.diary-reader .diary-back{font-size:14px;color:var(--muted);line-height:1.4}.diary-reader-date{font-size:12px;margin-bottom:6px}.diary-reader h2{font-size:22px;margin:0 0 18px;line-height:1.45}.diary-reader .diary-text{min-height:0;padding:0;line-height:1.9;font-size:16px}.diary-reader button:focus:not(:focus-visible),.library-list-modal button:focus:not(:focus-visible){outline:none}.diary-reader button:focus-visible,.library-list-modal button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 /* Ruled notebook diary */
 .diary-reader .diary-toolbar{border-bottom:0;margin-bottom:12px;padding-bottom:0}.diary-paper{position:relative;background:#1a222d;border:1px solid #34404e;border-radius:8px;padding:18px 14px 18px 29px;overflow:hidden}.diary-paper:before{content:'';position:absolute;top:0;bottom:0;left:18px;width:1px;background:#657e80;pointer-events:none}.diary-paper .diary-reader-date{margin-bottom:6px}.diary-paper h2{margin-bottom:18px}.diary-reader .diary-paper .diary-text{font-size:16px;line-height:32px;min-height:192px;padding:0;background:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,#34404e 31px,#34404e 32px);background-attachment:local}.diary-editor #diaryBodyInput{line-height:32px;padding:12px 14px 12px 29px;background-color:#1a222d;background-image:linear-gradient(to right,transparent 18px,#657e80 18px,#657e80 19px,transparent 19px),repeating-linear-gradient(to bottom,transparent 0,transparent 31px,#34404e 31px,#34404e 32px);background-origin:padding-box;background-position:0 0,0 12px;background-attachment:local;min-height:220px}.diary-reader .diary-back:focus-visible{outline:1px solid var(--muted);outline-offset:1px}.diary-reader .diary-back:focus:not(:focus-visible){outline:none;box-shadow:none}
-.weather-strip{box-sizing:border-box;width:100%;max-width:100%;margin-left:0;margin-right:0}.weather-detail-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}.weather-detail-head h2{margin:0;min-width:0;overflow-wrap:anywhere}.weather-search-icon{flex:0 0 44px;width:44px;height:44px;display:grid;place-items:center;padding:0;background:transparent;border:0;color:var(--accent)}.weather-search-icon svg{width:22px;height:22px}.weather-search-panel{margin:12px 0 16px}.weather-search-form{display:flex;gap:8px;align-items:center}.weather-search-form input{flex:1;min-width:0;width:0;margin:0;height:44px;font-size:16px}.weather-search-form button{flex:0 0 auto;min-height:44px;padding:0 14px}.weather-search-list{display:grid;gap:0;margin-top:10px;max-height:240px;overflow:auto;border:1px solid var(--line);border-radius:10px}.weather-search-result{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px;text-align:left;background:transparent;border:0;border-radius:0;border-bottom:1px solid var(--line);width:100%;min-width:0}.weather-search-result:last-child{border-bottom:0}.weather-search-result span:first-child{min-width:0;overflow-wrap:anywhere}.weather-search-result small{display:block;font-size:12px;color:var(--muted);margin-top:4px}.weather-search-result>span:last-child{color:var(--muted)}.weather-search-message{font-size:13px;margin:12px 0}.weather-search-summary{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}.weather-search-panel[hidden],#weatherSearchBack[hidden]{display:none!important}</style></head><body><main id="app"></main><nav id="nav"></nav><dialog id="modal"></dialog><script src="https://accounts.google.com/gsi/client" async defer></script><script>
+.weather-strip{box-sizing:border-box;width:100%;max-width:100%;margin-left:0;margin-right:0}.weather-detail-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}.weather-detail-head h2{margin:0;min-width:0;overflow-wrap:anywhere}.weather-search-icon{flex:0 0 44px;width:44px;height:44px;display:grid;place-items:center;padding:0;background:transparent;border:0;color:var(--accent)}.weather-search-icon svg{width:22px;height:22px}.weather-search-panel{margin:12px 0 16px}.weather-search-form{display:flex;gap:8px;align-items:center}.weather-search-form input{flex:1;min-width:0;width:0;margin:0;height:44px;font-size:16px}.weather-search-form button{flex:0 0 auto;min-height:44px;padding:0 14px}.weather-search-list{display:grid;gap:0;margin-top:10px;max-height:240px;overflow:auto;border:1px solid var(--line);border-radius:10px}.weather-search-result{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px;text-align:left;background:transparent;border:0;border-radius:0;border-bottom:1px solid var(--line);width:100%;min-width:0}.weather-search-result:last-child{border-bottom:0}.weather-search-result span:first-child{min-width:0;overflow-wrap:anywhere}.weather-search-result small{display:block;font-size:12px;color:var(--muted);margin-top:4px}.weather-search-result>span:last-child{color:var(--muted)}.weather-search-message{font-size:13px;margin:12px 0}.weather-search-summary{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}.weather-search-panel[hidden],#weatherSearchBack[hidden]{display:none!important}.weather-stack{display:grid;gap:8px;margin:12px 0 18px}.weather-stack>.weather-strip{margin:0}.weather-search-field{display:flex;align-items:center;position:relative;flex:1;min-width:0}.weather-search-form .weather-search-field input{width:100%;flex:1;padding-right:42px}.weather-search-field input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;display:none}.weather-search-form #weatherSearchClear{position:absolute;right:2px;top:0;min-height:44px;width:40px;padding:0;border:0;background:transparent;color:var(--muted);display:grid;place-items:center}.weather-search-form #weatherSearchClear svg{width:20px;height:20px}.weather-search-form #weatherSearchClear[hidden],#weatherSearchPin[hidden]{display:none!important}.weather-pin-action{color:var(--accent);background:var(--soft);font-weight:650}</style></head><body><main id="app"></main><nav id="nav"></nav><dialog id="modal"></dialog><script src="https://accounts.google.com/gsi/client" async defer></script><script>
 'use strict';
 const $=id=>document.getElementById(id), uid=()=>crypto.randomUUID(), clone=x=>JSON.parse(JSON.stringify(x)), esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const dateKey=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-'), dateObj=k=>new Date(k+'T00:00:00'), addDay=(k,n)=>{let d=dateObj(k);d.setDate(d.getDate()+n);return dateKey(d)}, today=()=>dateKey(new Date()), fmt=m=>String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'), mins=s=>/^\d{2}:[0-5]\d$/.test(s)?Number(s.slice(0,2))*60+Number(s.slice(3)):NaN;
@@ -291,22 +291,59 @@ function weatherHours(k=weatherDisplayDate(),now=Date.now(),data=state.weather?.
   return t.slice(0,10)===k&&ts>=cutoff?[{t:t.slice(11),ts,c:h.weather_code[i],temp:h.temperature_2m[i],p:h.precipitation_probability[i],wind:h.wind_gusts_10m[i]}]:[];
  });
 }
+let weatherExtraBusy=null,weatherExtraAttempt=null;
+function weatherPlaceKey(p){return p?String(p.latitude)+','+String(p.longitude):''}
+function weatherPlaceLabel(p){return p.name+(p.admin1&&p.admin1!==p.name?'（'+p.admin1+'）':'')}
+async function requestPlaceWeather(p){
+ const params=new URLSearchParams({latitude:String(p.latitude),longitude:String(p.longitude),timezone:'Asia/Tokyo',forecast_days:'7',daily:'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max',hourly:'weather_code,temperature_2m,precipitation_probability,wind_gusts_10m'});
+ const res=await fetch('https://api.open-meteo.com/v1/forecast?'+params);
+ if(!res.ok)throw Error('HTTP '+res.status);
+ const data=await res.json();
+ if(!Array.isArray(data.daily?.time)||!Array.isArray(data.hourly?.time))throw Error('weather');
+ return data;
+}
+async function fetchWeatherExtra(force=false){
+ const entry=state.weatherExtra;
+ if(!entry?.place||weatherExtraBusy===entry||(!force&&(Date.now()-(entry.stamp||0)<1800000||(weatherExtraAttempt?.entry===entry&&Date.now()-weatherExtraAttempt.time<60000))))return;
+ weatherExtraBusy=entry;weatherExtraAttempt={entry,time:Date.now()};
+ try{
+  const data=await requestPlaceWeather(entry.place);
+  if(state.weatherExtra!==entry)return;
+  entry.data=data;entry.stamp=Date.now();
+  await save();
+ }catch(e){console.warn(e)}
+ finally{
+  if(weatherExtraBusy===entry)weatherExtraBusy=null;
+  if(state.weatherExtra===entry&&page==='home'){
+   if(!$('modal').open)render();else refreshWeatherDetail();
+  }
+ }
+}
+function weatherStrip(data,stamp,label,action,k,now,extra=false){
+ const d=data?.daily,i=d?.time?.indexOf(k)??-1,current=weatherToday(now);
+ if(i<0)return '<button class="weather-strip muted" onclick="'+action+'">'+(extra?esc(label)+' · '+(weatherExtraBusy?'取得中…':'表示日の予報なし · 詳細'):weatherBusy?'天気予報を取得中…':weatherError?'天気取得失敗：'+esc(weatherError)+' · 再試行':d?'表示日 '+esc(k)+' の予報なし · 再取得':'天気予報を再取得')+'</button>';
+ const h=weatherHours(k,now,data),partial=k===current,slot=h.find(x=>x.ts===weatherCutoff(now)),c=partial?slot?.c:d.weather_code[i];
+ const probs=h.map(x=>x.p).filter(Number.isFinite),p=partial?(probs.length?Math.max(...probs):null):d.precipitation_probability_max[i];
+ const a=h.find(x=>x.p>=60||(Number.isFinite(x.c)&&weatherIcon(x.c)==='❄️')||x.wind>=50);
+ const valid=Number.isFinite(c),temp=v=>Number.isFinite(v)?Math.round(v)+'°':'—';
+ return '<button class="weather-strip" onclick="'+action+'"><span class="weather-symbol">'+(valid?weatherIcon(c):'—')+'</span><span class="grow"><strong>'+(valid?weatherName(c):'現在の予報なし')+'</strong><small>'+esc(label)+(partial?' · 現在の予報':'')+(Date.now()-stamp>3600000?' · 前回の予報':'')+'</small></span><span class="weather-high">↑'+temp(d.temperature_2m_max[i])+'</span><span class="weather-low">↓'+temp(d.temperature_2m_min[i])+'</span><small>💧最大 '+(Number.isFinite(p)?p+'%':'—')+'</small><span>›</span>'+(a?'<span class="weather-alert">'+(weatherIcon(a.c)==='❄️'?'❄️':a.p>=60?'☔':'💨')+' '+(a.ts===weatherCutoff(now)?'現在':a.t+'頃')+' '+(weatherIcon(a.c)==='❄️'?'雪':a.p>=60?'降水 '+a.p+'%':'強い風に注意')+'</span>':'')+'</button>';
+}
 function weatherCard(){
  const now=Date.now(),k=weatherDisplayDate(now),current=weatherToday(now);
  if(k<current)return '';
  void fetchWeather();
- const d=state.weather?.data?.daily,i=d?.time.indexOf(k)??-1;
- if(i<0)return '<button class="weather-strip muted" onclick="fetchWeather(true);render()">'+(weatherBusy?'天気予報を取得中…':weatherError?'天気取得失敗：'+esc(weatherError)+' · 再試行':d?'表示日 '+esc(k)+' の予報なし · 再取得':'天気予報を再取得')+'</button>';
- const h=weatherHours(k,now),partial=k===current,slot=h.find(x=>x.ts===weatherCutoff(now)),c=partial?slot?.c:d.weather_code[i];
- const probs=h.map(x=>x.p).filter(Number.isFinite),p=partial?(probs.length?Math.max(...probs):null):d.precipitation_probability_max[i];
- const a=h.find(x=>x.p>=60||(Number.isFinite(x.c)&&weatherIcon(x.c)==='❄️')||x.wind>=50);
- const valid=Number.isFinite(c),temp=v=>Number.isFinite(v)?Math.round(v)+'°':'—';
- return '<button class="weather-strip" onclick="weatherDetail()"><span class="weather-symbol">'+(valid?weatherIcon(c):'—')+'</span><span class="grow"><strong>'+(valid?weatherName(c):'現在の予報なし')+'</strong><small>川口市'+(partial?' · 現在の予報':'')+(Date.now()-state.weather.stamp>3600000?' · 前回の予報':'')+'</small></span><span class="weather-high">↑'+temp(d.temperature_2m_max[i])+'</span><span class="weather-low">↓'+temp(d.temperature_2m_min[i])+'</span><small>💧最大 '+(Number.isFinite(p)?p+'%':'—')+'</small><span>›</span>'+(a?'<span class="weather-alert">'+(weatherIcon(a.c)==='❄️'?'❄️':a.p>=60?'☔':'💨')+' '+(a.ts===weatherCutoff(now)?'現在':a.t+'頃')+' '+(weatherIcon(a.c)==='❄️'?'雪':a.p>=60?'降水 '+a.p+'%':'強い風に注意')+'</span>':'')+'</button>';
+ const data=state.weather?.data,action=data?.daily?.time?.includes(k)?'weatherDetail()':'fetchWeather(true);render()';
+ const home=weatherStrip(data,state.weather?.stamp||0,'川口市',action,k,now);
+ const extra=state.weatherExtra;
+ if(!extra?.place)return home;
+ void fetchWeatherExtra();
+ return '<div class="weather-stack">'+home+weatherStrip(extra.data,extra.stamp||0,weatherPlaceLabel(extra.place),'weatherDetail(true)',k,now,true)+'</div>';
 }
 let weatherDetailSession=null;
-function weatherDetail(){
- weatherDetailSession={place:null,data:null,stamp:0,results:[],request:0};
- modal('<div class="weather-detail-head"><h2 id="weatherDetailTitle">川口市の天気</h2><button type="button" class="weather-search-icon" aria-label="地域を検索" aria-expanded="false" onclick="weatherSearchToggle()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg></button></div><div id="weatherSearchPanel" class="weather-search-panel" hidden><form class="weather-search-form" onsubmit="weatherSearchSubmit(event)"><input id="weatherSearchQuery" type="search" aria-label="地域名または郵便番号" placeholder="地域名・郵便番号" autocomplete="off" enterkeyhint="search"><button type="submit" class="primary">検索</button></form><div id="weatherSearchResults" aria-live="polite"></div></div><div id="weatherDetailContent"></div><button id="weatherSearchBack" class="wide" hidden onclick="weatherSearchBack()">川口市に戻る</button>'+btn('閉じる','weatherDetailClose()','wide'));
+function weatherDetail(extra=false){
+ const pinned=extra?state.weatherExtra:null;
+ weatherDetailSession={place:pinned?.place||null,data:pinned?.data||null,stamp:pinned?.stamp||0,results:[],request:0,pinBusy:false};
+ modal('<div class="weather-detail-head"><h2 id="weatherDetailTitle">川口市の天気</h2><button type="button" class="weather-search-icon" aria-label="地域を検索" aria-expanded="false" onclick="weatherSearchToggle()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg></button></div><div id="weatherSearchPanel" class="weather-search-panel" hidden><form class="weather-search-form" onsubmit="weatherSearchSubmit(event)"><div class="weather-search-field"><input id="weatherSearchQuery" type="search" aria-label="地域名または郵便番号" placeholder="地域名・郵便番号" autocomplete="off" enterkeyhint="search" oninput="weatherSearchInput()"><button id="weatherSearchClear" type="button" aria-label="入力を全消去" onclick="weatherSearchClear()" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m7 7 10 10M17 7 7 17"/></svg></button></div><button type="submit" class="primary">検索</button></form><div id="weatherSearchResults" aria-live="polite"></div></div><div id="weatherDetailContent"></div><button id="weatherSearchPin" class="wide weather-pin-action" hidden onclick="weatherSearchPin()">ホームに表示</button><button id="weatherSearchBack" class="wide" hidden onclick="weatherSearchBack()">川口市に戻る</button>'+btn('閉じる','weatherDetailClose()','wide'));
  refreshWeatherDetail();
 }
 function weatherDetailClose(){weatherDetailSession=null;closeModal()}
@@ -319,7 +356,29 @@ function weatherSearchToggle(){
  p.hidden=!p.hidden;
  $('modal').querySelector('.weather-search-icon').setAttribute('aria-expanded',String(!p.hidden));
  if(p.hidden){s.request++;$('weatherSearchResults').innerHTML='';s.results=[]}
- else $('weatherSearchQuery').focus();
+ else {updateWeatherSearchClear();$('weatherSearchQuery').focus()}
+}
+function updateWeatherSearchClear(){const q=$('weatherSearchQuery'),b=$('weatherSearchClear');if(q&&b)b.hidden=!q.value}
+function weatherSearchInput(){const s=weatherDetailSession;if(!s)return;s.request++;s.results=[];$('weatherSearchResults').innerHTML='';updateWeatherSearchClear()}
+function weatherSearchClear(){const q=$('weatherSearchQuery');if(!q)return;q.value='';weatherSearchInput();q.focus()}
+function weatherIsPinned(s){return !!s?.place&&weatherPlaceKey(s.place)===weatherPlaceKey(state.weatherExtra?.place)}
+function updateWeatherPinButton(s){
+ const b=$('weatherSearchPin');if(!b)return;
+ b.hidden=!s?.place;b.disabled=!!s?.pinBusy;
+ if(s?.place)b.textContent=weatherIsPinned(s)?'ホーム表示を解除':state.weatherExtra?.place?'ホーム表示をこの地域に変更':'ホームに表示';
+}
+async function weatherSearchPin(){
+ const s=weatherDetailSession;
+ if(!s?.place||s.pinBusy||!weatherSearchActive(s))return;
+ const old=state.weatherExtra,remove=weatherIsPinned(s);
+ if(!remove&&!s.data)return;
+ s.pinBusy=true;updateWeatherPinButton(s);
+ if(remove)delete state.weatherExtra;else state.weatherExtra={place:s.place,data:s.data,stamp:s.stamp};
+ try{
+  await save();
+  if(page==='home')render();
+ }catch(e){if(old)state.weatherExtra=old;else delete state.weatherExtra;if(page==='home')render()}
+ finally{ s.pinBusy=false;if(weatherSearchActive(s))updateWeatherPinButton(s) }
 }
 function weatherSearchMessage(message){$('weatherSearchResults').innerHTML='<p class="muted weather-search-message">'+esc(message)+'</p>'}
 function weatherPlaceCaption(p){return [...new Set([p.admin1,p.admin2,p.country].filter(x=>x&&x!==p.name))].join(' · ')}
@@ -356,11 +415,7 @@ async function weatherSearchSelect(index){
  const request=++s.request;
  weatherSearchMessage(p.name+'の天気を取得中…');
  try{
-  const params=new URLSearchParams({latitude:String(p.latitude),longitude:String(p.longitude),timezone:'Asia/Tokyo',forecast_days:'7',daily:'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max',hourly:'weather_code,temperature_2m,precipitation_probability,wind_gusts_10m'});
-  const res=await fetch('https://api.open-meteo.com/v1/forecast?'+params);
-  if(!res.ok)throw Error('HTTP '+res.status);
-  const data=await res.json();
-  if(!Array.isArray(data.daily?.time)||!Array.isArray(data.hourly?.time))throw Error('weather');
+  const data=await requestPlaceWeather(p);
   if(!weatherSearchActive(s,request))return;
   s.place=p;s.data=data;s.stamp=Date.now();s.results=[];
   $('weatherSearchPanel').hidden=true;
@@ -376,7 +431,7 @@ function weatherSearchBack(){
  s.request++;s.place=null;s.data=null;s.stamp=0;s.results=[];
  $('weatherSearchPanel').hidden=true;
  $('modal').querySelector('.weather-search-icon').setAttribute('aria-expanded','false');
- $('weatherSearchQuery').value='';
+ $('weatherSearchQuery').value='';updateWeatherSearchClear();
  $('weatherSearchResults').innerHTML='';
  $('weatherDetailContent').dataset.weatherKey='';
  refreshWeatherDetail();
@@ -384,6 +439,9 @@ function weatherSearchBack(){
 function refreshWeatherDetail(){
  const content=$('weatherDetailContent'),s=weatherDetailSession;
  if(!$('modal').open||!content||!s)return;
+ const pinned=state.weatherExtra;
+ if(weatherIsPinned(s)&&pinned.stamp>s.stamp){s.data=pinned.data;s.stamp=pinned.stamp}
+ updateWeatherPinButton(s);
  const now=Date.now(),k=weatherDisplayDate(now),cutoff=weatherCutoff(now),data=s.place?s.data:state.weather?.data;
  const key=k+'|'+cutoff+'|'+(s.place?s.place.latitude+','+s.place.longitude+'|'+s.stamp:'home|'+(state.weather?.stamp||0));
  if(content.dataset.weatherKey===key)return;
@@ -517,7 +575,7 @@ let sign=1;function shiftDialog(){let items=day().items.filter(x=>hasTime(x)&&!x
 function shifted(){let n=mins($('delta').value)*sign,from=Number($('from').value);return day().items.filter(x=>hasTime(x)&&!x.fixed&&timeKey(x)>=from).map(x=>({...x,start:x.start==null?null:x.start+n,end:x.end==null?null:x.end+n}))}
 function preview(){let a=shifted();$('preview').innerHTML='<p>'+(sign>0?'＋':'−')+esc($('delta').value)+'</p>'+a.map(x=>'<p>'+esc(x.name)+'　'+timeLabel(x)+'</p>').join('')}
 function applyShift(){let a=shifted();if(a.some(x=>[x.start,x.end].some(v=>v!=null&&(!Number.isFinite(v)||v<0||v>2880)))){alert('時刻を確認してください');return}let d=day(),before=clone(d.items);d.items=d.items.map(x=>a.find(y=>y.id===x.id)||x);closeModal();change();if(confirm('変更しました。取り消しますか？')){d.items=before;change()}}
-function settings(){modal('<div class="settings-form"><div class="task-picker-head"><h2>設定</h2><button onclick="closeModal()" aria-label="閉じる">×</button></div><div class="settings-group"><h3>Googleカレンダー</h3><label>OAuth クライアントID</label><input id="client" value="'+esc(state.google.client)+'"><div class="settings-actions">'+btn('保存',"state.google.client=$('client').value.trim();token='';expires=0;save();closeModal();render()")+btn('Google認証','closeModal();authorize()')+btn('カレンダー選択','chooseCalendars()')+'</div></div><div class="settings-group"><h3>データ管理</h3>'+btn('バックアップ','backup()','wide')+'<label>復元</label><input type="file" accept="application/json" onchange="restore(this)"></div><p class="settings-version">Dayframe v0.3.70</p></div>')}
+function settings(){modal('<div class="settings-form"><div class="task-picker-head"><h2>設定</h2><button onclick="closeModal()" aria-label="閉じる">×</button></div><div class="settings-group"><h3>Googleカレンダー</h3><label>OAuth クライアントID</label><input id="client" value="'+esc(state.google.client)+'"><div class="settings-actions">'+btn('保存',"state.google.client=$('client').value.trim();token='';expires=0;save();closeModal();render()")+btn('Google認証','closeModal();authorize()')+btn('カレンダー選択','chooseCalendars()')+'</div></div><div class="settings-group"><h3>データ管理</h3>'+btn('バックアップ','backup()','wide')+'<label>復元</label><input type="file" accept="application/json" onchange="restore(this)"></div><p class="settings-version">Dayframe v0.3.71</p></div>')}
 async function backup(){
  try{
   const t=db.transaction(['data','diaryMeta','diaryBody']),done=idbDone(t);
@@ -545,7 +603,7 @@ async function restore(el){
   await done;state=main;view=main.active;planning=false;diaryGeneration++;diaryOpenGeneration++;diaryDraft=null;diaryCurrent=null;diaryBedtime=false;closeModal();if(page==='diary'&&$('diaryList'))void diaryLoad(true);else render();
  }catch(e){alert('復元できませんでした。保存済みのデータは維持されています。')}finally{restoringData=false}
 }
-function refreshHome(){void fetchWeather(true);authorize()}
+function refreshHome(){void fetchWeather(true);void fetchWeatherExtra(true);authorize()}
 function authorize(){if(token&&Date.now()<expires){sync();return}if(!state.google.client){settings();return}if(!window.google?.accounts?.oauth2){alert('Google認証を読み込めません');return}google.accounts.oauth2.initTokenClient({client_id:state.google.client,scope:'https://www.googleapis.com/auth/calendar.readonly',callback:async r=>{if(r.error){alert('認証できませんでした');return}token=r.access_token;expires=Date.now()+r.expires_in*1000-30000;writeGranted=false;await sync()}}).requestAccessToken({prompt:''})}
 async function api(path,auth=token){let r=await fetch('https://www.googleapis.com/calendar/v3/'+path,{headers:{Authorization:'Bearer '+auth}});if(r.status===401&&auth===token){token='';expires=0;writeGranted=false}if(!r.ok)throw Error('Google同期失敗 (HTTP '+r.status+')');return r.json()}
 async function chooseCalendars(){if(!token||Date.now()>=expires){closeModal();authorize();return}try{let r=await api('users/me/calendarList');$('modal').innerHTML='<h2>カレンダー選択</h2>'+r.items.map(x=>'<label><input type="checkbox" class="cal" value="'+esc(x.id)+'" '+(state.google.calendars.includes(x.id)?'checked':'')+'>'+esc(x.summary)+'</label>').join('')+btn('保存',"state.google.calendars=Array.from(document.querySelectorAll('.cal:checked'),x=>x.value);syncEpoch++;save();closeModal();sync()")}catch{alert('取得できませんでした')}}
@@ -623,5 +681,5 @@ function sync(){
  if(!syncTask)syncTask=drainGoogleSync().finally(()=>{syncTask=null;if(syncPending.size&&token&&Date.now()<expires)sync()});
  return syncTask;
 }
-openDB().then(()=>{view=state.active;render();sync();$('modal').addEventListener('cancel',e=>{if(diaryDraft&&$('diaryTitle')){e.preventDefault();diaryCancel()}});setInterval(()=>{if(page==='home'){if(!$('modal').open)render();else if($('weatherDetailContent')){refreshWeatherDetail();void fetchWeather()}}},60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden){render();refreshWeatherDetail();sync()}});if('serviceWorker'in navigator){let controlled=!!navigator.serviceWorker.controller,reloading=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(controlled&&!reloading){if(diaryDirty()||diarySaving){diaryUpdatePending=true}else{reloading=true;location.reload()}}controlled=true});navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(reg=>{const check=()=>reg.update().catch(console.warn);check();document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});window.addEventListener('pageshow',check)}).catch(console.warn)}}).catch(()=>alert('データベースを開けませんでした'));
+openDB().then(()=>{view=state.active;render();sync();$('modal').addEventListener('cancel',e=>{if(diaryDraft&&$('diaryTitle')){e.preventDefault();diaryCancel()}});setInterval(()=>{if(page==='home'){if(!$('modal').open)render();else if($('weatherDetailContent')){refreshWeatherDetail();void fetchWeather();void fetchWeatherExtra()}}},60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden){render();refreshWeatherDetail();sync()}});if('serviceWorker'in navigator){let controlled=!!navigator.serviceWorker.controller,reloading=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(controlled&&!reloading){if(diaryDirty()||diarySaving){diaryUpdatePending=true}else{reloading=true;location.reload()}}controlled=true});navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(reg=>{const check=()=>reg.update().catch(console.warn);check();document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});window.addEventListener('pageshow',check)}).catch(console.warn)}}).catch(()=>alert('データベースを開けませんでした'));
 </script></body></html>
